@@ -3,92 +3,171 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Sumit Singh Sisodia — Design Engineer and Executive M.Tech student in Hybrid & Electric Vehicle Technology. Explore battery modelling, EV engineering and hardware design projects.">
+<title>Sumit Singh Sisodia | EV Battery Design and Modelling Engineer</title>
+<meta name="description" content="Sumit Singh Sisodia designs high-voltage battery systems for electric trucks at VECV and builds physics-based battery cell models at IIT Indore.">
 <meta name="theme-color" content="#f6f1e9">
-<title>Sumit Singh Sisodia | Design Engineer & EV Research</title>
-<style>
-:root{--paper:#f6f1e9;--surface:#fcfaf6;--sand:#e9ded0;--ink:#382d26;--muted:#746457;--accent:#866347;--line:#ddd0c0;--soft:#eee5d9}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:30px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-underline-offset:5px}a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}.wrap{max-width:1180px;margin:auto;padding:0 36px}.skip{position:absolute;left:16px;top:-80px;background:var(--surface);padding:12px;z-index:10}.skip:focus{top:12px}header{border-bottom:1px solid var(--line)}nav{min-height:94px;display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font-family:Georgia,serif;font-weight:normal;text-decoration:none;letter-spacing:-1px;font-size:30px}.brand small{font:10px/1.4 system-ui,sans-serif;letter-spacing:2px;text-transform:uppercase;display:block;color:var(--muted)}.navlinks{display:flex;flex-wrap:wrap;gap:30px;font-size:13px;font-weight:550}.navlinks a{text-decoration:none;padding:8px 0}.navlinks a:hover{color:var(--accent);text-decoration:underline}.hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:70px;align-items:center;padding:76px 0 66px}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:650;color:var(--accent);margin:0 0 20px}h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(48px,6.7vw,82px);line-height:1.05;letter-spacing:-3px;margin:0 0 26px;font-weight:normal}h1 span{display:block}.tagline{font:normal 22px/1.5 Georgia,serif;color:var(--muted);margin:0 0 24px;max-width:460px}.intro{max-width:560px;color:var(--muted);font-size:15px;margin:0 0 14px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.button{padding:12px 20px;border:1px solid #b39c86;border-radius:3px;font-size:13px;font-weight:600;text-decoration:none;transition:background .18s,color .18s}.button.primary{background:var(--ink);border-color:var(--ink);color:var(--surface)}.button:hover{background:var(--sand);color:var(--ink)}.portrait-card{margin:0;padding:12px;background:var(--surface);border:1px solid var(--line);box-shadow:0 16px 40px #59412c0a}.portrait{position:relative;aspect-ratio:4/4.6;background:linear-gradient(140deg,#e7d9c8,#d3bea6);overflow:hidden;display:grid;place-items:center}.portrait:before,.portrait:after{content:"";position:absolute;border:1px solid #af967a66;border-radius:50%;width:95%;aspect-ratio:1;pointer-events:none}.portrait:before{left:26%;top:18%}.portrait:after{left:-30%;top:52%}.portrait-placeholder{text-align:center;position:relative;z-index:1;color:#6b533e}.portrait-placeholder span{font:normal 76px/1.1 Georgia,serif;display:block;letter-spacing:-4px}.portrait-placeholder small{display:block;font-size:10px;text-transform:uppercase;letter-spacing:3px;margin-top:18px}.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}.portrait-card figcaption{padding:16px 9px 7px;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:12px}.portrait-card figcaption strong{font-weight:600;color:var(--ink)}.strip{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;padding:22px 0;border-block:1px solid var(--line);font-size:12px;color:var(--muted)}.strip b{font-size:10px;color:var(--accent);margin-right:14px;font-weight:500}section{padding:68px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:30px}h2{font:normal 38px/1.18 Georgia,serif;letter-spacing:-1px;margin:0}h3{line-height:1.35;font-size:20px;font-weight:600;margin:20px 0 14px;letter-spacing:-.4px}.section-head>p{max-width:400px;margin:0;color:var(--muted);font-size:14px}.section-head .eyebrow{margin-bottom:12px}.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:var(--surface);border:1px solid var(--line);padding:26px;border-radius:4px;min-width:0}.projects .card{display:flex;flex-direction:column;align-items:flex-start;border-top:3px solid #b79878}.card p{color:var(--muted);font-size:14px;margin:0 0 16px}.number{font-size:10px;font-weight:650;letter-spacing:1.5px;color:var(--accent)}.status{font-size:10px;background:var(--soft);color:#6f533d;padding:3px 8px;border-radius:3px;margin-top:12px}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:14px}.tag{border:1px solid var(--line);border-radius:3px;font-size:10px;padding:4px 8px;color:var(--muted)}.two{display:grid;grid-template-columns:1fr 1.1fr;gap:66px}.role{font-size:21px;font-weight:600;margin:0 0 16px;line-height:1.4}.copy{color:var(--muted);font-size:15px;margin-top:0}.skills{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:var(--soft)}.skills h3{font-size:14px;margin:0 0 10px;letter-spacing:0}.skills p{font-size:13px;margin:0}.education{margin:0;padding:0;list-style:none}.education li{padding-left:24px;border-left:2px solid #c3a88e}.education li+li{margin-top:30px}.education h3{margin:0 0 10px;font-size:18px}.education p{margin:0;color:var(--muted);font-size:14px}.note{display:inline-block;font-size:11px;color:#6f533d;background:var(--soft);padding:3px 10px;margin-top:12px}footer{display:flex;justify-content:space-between;gap:20px;padding-top:28px!important;padding-bottom:28px!important;font-size:11px;color:var(--muted)}
-@media(min-width:851px) and (max-width:1050px){.hero{gap:36px}.card{padding:21px}.two{gap:36px}}
-@media(max-width:850px){.hero{grid-template-columns:minmax(0,1fr);gap:36px;padding:48px 0}.portrait-card{width:min(100%,370px)}h1{font-size:clamp(48px,9vw,72px)}.projects{grid-template-columns:1fr}.two{grid-template-columns:1fr;gap:30px}.section-head{display:block}.section-head>p{margin-top:16px}section{padding:44px 0}.projects .card{display:grid;grid-template-columns:1fr auto}.projects .card h3,.projects .card p,.projects .card .tags{grid-column:1/-1}.status{margin-top:0}.tags{padding-top:6px}}
-@media(max-width:480px){.wrap{padding-left:22px;padding-right:22px}nav{align-items:flex-start;flex-direction:column;padding-top:20px;padding-bottom:16px;gap:10px}.brand small{display:none}.navlinks{gap:24px}h1{font-size:50px;letter-spacing:-2px}.tagline{font-size:20px}.skills{grid-template-columns:1fr}.card{padding:22px}.strip{gap:10px;flex-direction:column}h2{font-size:32px}footer{flex-direction:column;gap:4px}.button{padding:11px 15px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
-/* Compact portrait and a single-line name, scaled to the available width. */
-.hero{grid-template-columns:minmax(0,1fr) 240px;gap:48px;padding:60px 0}
-.hero>div{min-width:0;container-type:inline-size}
-h1{font-size:clamp(28px,4.4vw,56px);font-size:clamp(20px,8.1cqi,56px);white-space:nowrap;letter-spacing:-1.6px;line-height:1.2;margin-bottom:20px}
-.portrait-card{width:240px;justify-self:end;padding:9px}
-.portrait{aspect-ratio:4/4.6}
-.portrait img{object-position:center 25%}
-.portrait-card figcaption{display:block;text-align:center;padding:12px 2px 4px;font-size:11px}
-.portrait-card figcaption span{display:block;margin-top:3px}
-.project-art{width:100%;height:118px;display:grid;place-items:center;background:linear-gradient(135deg,var(--soft),#f8f3ed);border:1px solid var(--line);border-radius:4px;margin-bottom:22px;grid-column:1/-1;color:var(--accent)}
-.project-art svg{width:142px;height:92px;overflow:visible}
-@media(max-width:850px){.hero{grid-template-columns:minmax(0,1fr) 190px;gap:28px}.portrait-card{width:190px}.hero .intro{font-size:14px}.hero .tagline{font-size:20px}}
-@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr);gap:28px;padding:40px 0}.portrait-card{width:190px;justify-self:start}.hero h1{letter-spacing:-1px}.project-art{height:108px}}
-
-/* Contact placeholders: edit the CONTACT DETAILS block beneath the portrait. */
-.contact-panel{font-style:normal;border-top:1px solid var(--line);margin:14px 3px 0;padding:16px 5px 4px;text-align:left}
-.contact-heading{margin:0 0 12px;font-size:10px;font-weight:650;letter-spacing:1.7px;text-transform:uppercase;color:var(--accent)}
-.contact-row{display:flex;align-items:center;gap:10px;padding:9px 0;text-decoration:none;font-size:11px;line-height:1.5;border-radius:3px}
-.contact-row svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;color:var(--accent)}
-.contact-row>span{min-width:0;overflow-wrap:anywhere}
-.contact-row small{display:block;color:var(--muted);font-size:9px;letter-spacing:.6px;margin-bottom:2px}
-.contact-row:hover{background:var(--soft)}
-.contact-row:hover>span>span{text-decoration:underline;text-underline-offset:3px}
-.contact-example{font-size:9px;color:var(--muted);margin:12px 0 0;line-height:1.5}
-.hero{align-items:start}
-@media(max-width:850px) and (min-width:641px){.contact-row{gap:8px;font-size:10px}.contact-panel{padding-left:0;padding-right:0}}
-@media(max-width:640px){.portrait-card{width:240px;max-width:100%}.portrait{width:170px;margin:0 auto}.contact-row{font-size:11px}}
-
-/* Portrait and contact sidebar: confined to the introductory section. */
-.hero{grid-template-columns:minmax(0,1fr) 442px;gap:32px;align-items:center}
-.hero>.profile-side{container-type:normal;display:grid;grid-template-columns:230px minmax(0,1fr);gap:18px;align-items:start;min-width:0}
-.profile-side .portrait-card{width:230px;max-width:100%;justify-self:start;padding:8px;margin:0}
-.profile-side .portrait{width:100%;margin:0;aspect-ratio:4/4.6}
-.profile-side .portrait-card figcaption{font-size:10px;padding:10px 0 2px}
-.profile-side .contact-panel{border-top:0;border-left:1px solid var(--line);margin:8px 0 0;padding:1px 0 0 16px;min-width:0;background:transparent}
-.profile-side .contact-heading{margin:0 0 9px;font-size:9px;letter-spacing:1.5px}
-.profile-side .contact-row{gap:9px;padding:7px 0;font-size:10px;line-height:1.45;min-height:43px}
-.profile-side .contact-row svg{width:18px;height:18px}
-.profile-side .contact-row small{font-size:9px;margin-bottom:2px}
-.profile-side .contact-example{font-size:8px;margin:8px 0 0}
-@media(min-width:851px) and (max-width:1050px){.hero{grid-template-columns:minmax(0,1fr) 364px;gap:24px}.hero>.profile-side{grid-template-columns:160px minmax(0,1fr);gap:14px}.profile-side .portrait-card{width:160px}.profile-side .contact-panel{padding-left:12px}.profile-side .contact-row{min-height:39px;padding:5px 0}}
-@media(max-width:850px){.hero{grid-template-columns:minmax(0,1fr);gap:30px}.hero>.profile-side{width:min(100%,420px);grid-template-columns:190px minmax(0,1fr);gap:20px}.hero h1{font-size:clamp(20px,8.1cqi,56px)}}
-@media(max-width:480px){.hero>.profile-side{grid-template-columns:140px minmax(0,1fr);gap:12px}.profile-side .portrait-card{width:140px;padding:6px}.profile-side .contact-panel{padding-left:10px;margin-top:3px}.profile-side .contact-row{gap:7px;min-height:35px;padding:4px 0;font-size:9px}.profile-side .contact-row svg{width:15px;height:15px}.profile-side .contact-row small{font-size:8px}.profile-side .contact-heading{font-size:8px;margin-bottom:6px}.profile-side .contact-example{display:none}.profile-side .portrait-card figcaption{font-size:9px}}
-</style>
+<link rel="canonical" href="https://sssisodia11.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sssisodia11.github.io/">
+<meta property="og:title" content="Sumit Singh Sisodia | EV Battery Design and Modelling Engineer">
+<meta property="og:description" content="High-voltage battery systems for electric trucks, and physics-based models of the cells inside them.">
+<meta property="og:image" content="https://sssisodia11.github.io/assets/portrait.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sumit Singh Sisodia","jobTitle":"EV Component Designer","worksFor":{"@type":"Organization","name":"Volvo Eicher Commercial Vehicles"},"url":"https://sssisodia11.github.io/","sameAs":["https://www.linkedin.com/in/sumit-singh-sisodia","https://github.com/sssisodia11"]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#main" aria-label="Sumit Singh Sisodia home">SSS.<small>Engineering portfolio</small></a><div class="navlinks"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a></div></nav></header>
-<main id="main" class="wrap">
-<div class="hero">
-<div><p class="eyebrow">Design Engineer &nbsp; / &nbsp; EV Technology</p><h1>Sumit Singh Sisodia</h1><p class="tagline">Exploring electric mobility.<br>Through design &amp; modelling.</p><p class="intro">A design engineer working on electric vehicles, pursuing an Executive M.Tech in Hybrid &amp; Electric Vehicle Technology at IIT Indore.</p><p class="intro">My work connects hardware design, battery modelling and simulation, with an interest in understanding how electric systems behave in practice.</p><div class="actions"><a class="button primary" href="#projects">Explore my projects ↗</a><a class="button" href="#experience">Engineering background</a></div></div>
-<div class="profile-side"><figure class="portrait-card"><div class="portrait"><img src="professional_photo.png" alt="Sumit Singh Sisodia" width="550" height="640"></div><figcaption><strong>Design. Model. Refine.</strong><span>Electric mobility</span></figcaption></figure>
-<!-- CONTACT DETAILS: Replace the displayed values AND the href values below with your own details. -->
-<address class="contact-panel" aria-label="Contact details">
-<p class="contact-heading">Get in touch</p>
-<a class="contact-row" href="tel:+910000000000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a15 15 0 0 1-7-7l2-2-2-5Z"/></svg><span><small>Phone</small><span>+91 90583 85001</span></span></a>
-<a class="contact-row" href="mailto:your.name@example.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span><small>Gmail / Email</small><span>sss11aug@gmail.com</span></span></a>
-<a class="contact-row" href="https://www.linkedin.com/in/your-username/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7m4 0v-7m0 3a3 3 0 0 1 6 0v4"/><circle cx="7" cy="7" r=".8" fill="currentColor" stroke="none"/></svg><span><small>LinkedIn</small><span>www.linkedin.com/in/sumit-singh-sisodia</span></span></a>
-<a class="contact-row" href="https://github.com/your-username" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 0 0-1-2.7c3-.3 6-1.5 6-6A4.7 4.7 0 0 0 19 6c.2-1 .2-2-.3-3-1 0-3 1-3.7 1.5a12 12 0 0 0-6 0C8.3 4 6.3 3 5.3 3c-.5 1-.5 2-.3 3a4.7 4.7 0 0 0-1 3.3c0 4.5 3 5.7 6 6A3.5 3.5 0 0 0 9 18v4"/></svg><span><small>GitHub</small><span>@sssisodia11</span></span></a>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#main" aria-label="Sumit Singh Sisodia, home">SSS.</a><div class="navlinks"><a href="#work">Battery model</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="cells/index.html">Cell Notebook</a><a href="#contact">Contact</a></div></nav></header>
 
-</address></div>
+<main id="main">
+<div class="wrap">
+<div class="hero">
+  <div>
+    <h1>Sumit Singh Sisodia</h1>
+    <p class="role">EV Component Designer, Volvo Eicher Commercial Vehicles<br>Executive M.Tech, IIT Indore</p>
+    <p class="lead">I design high-voltage battery systems for electric trucks, and I build physics-based models of the cells that go inside them.</p>
+    <div class="actions"><a class="button primary" href="projects/dfn-lfp-cell.html">See the battery model</a><a class="button" href="mailto:sss11aug@gmail.com">Email me</a></div>
+  </div>
+  <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Sumit Singh Sisodia" width="720" height="538">
 </div>
-<div class="strip" aria-label="Areas of work"><span><b>01</b> Battery modelling</span><span><b>02</b> Design &amp; development</span><span><b>03</b> Simulation &amp; control</span></div>
-<section id="projects"><div class="section-head"><div><p class="eyebrow">Research &amp; development</p><h2>Engineering projects</h2></div><p>Ongoing work in battery behaviour, health estimation and autonomous systems.</p></div><div class="projects">
-<article class="card"><div class="project-art" aria-hidden="true"><svg viewBox="0 0 160 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="28" width="62" height="46" rx="7"/><path d="M82 43h7v16h-7M31 39v24m10-24v24m10-24v24" opacity=".45"/><path d="m64 38-9 14h11l-8 13"/><rect x="106" y="20" width="34" height="25" rx="4"/><path d="M113 37l6-9 6 7 8-9M94 35h6m-6 31h6m23-14v12M107 67h32v15h-32zM82 67h12V35M115 82v5m16-5v5"/><circle cx="123" cy="49" r="2" fill="currentColor" stroke="none"/></svg></div><span class="number">PROJECT 01</span><span class="status">In development</span><h3><a href="cells/index.html">Battery digital twin</a></h3><p>Developing a physics-based battery digital twin to investigate battery behaviour and support advanced battery pack development.</p><div class="tags"><span class="tag">Battery modelling</span><span class="tag">Digital twin</span></div><a href="cells/index.html" style="margin-top:18px;font-size:12px;font-weight:600">Explore the Cell Notebook →</a></article>
-<article class="card"><div class="project-art" aria-hidden="true"><svg viewBox="0 0 160 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="28" y="22" width="98" height="54" rx="8"/><path d="M126 39h8v20h-8M18 88h122"/><path d="M38 51h17l8-17 12 32 10-23 8 8h22"/><path d="M39 30h27" opacity=".4"/><circle cx="112" cy="27" r="14" fill="#eee5d9"/><path d="m105 27 5 5 9-11"/><path d="M43 81v7m62-7v7" opacity=".45"/></svg></div><span class="number">PROJECT 02</span><span class="status">In development</span><h3>Battery health & life estimation</h3><p>Developing State of Health (SOH) and Remaining Useful Life (RUL) algorithms to better understand battery ageing and estimate useful life.</p><div class="tags"><span class="tag">SOH estimation</span><span class="tag">RUL prediction</span></div><!-- Add dataset provenance, baseline, held-out evaluation and measured errors when available. --></article>
-<article class="card"><div class="project-art" aria-hidden="true"><svg viewBox="0 0 160 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m69 42-23-16m45 16 23-16M69 58 46 74m45-16 23 16" stroke-width="4"/><rect x="64" y="35" width="32" height="30" rx="9"/><ellipse cx="39" cy="23" rx="23" ry="10"/><ellipse cx="121" cy="23" rx="23" ry="10"/><ellipse cx="39" cy="77" rx="23" ry="10"/><ellipse cx="121" cy="77" rx="23" ry="10"/><path d="M39 18v10m82-10v10M39 72v10m82-10v10M74 65v9h12v-9"/><circle cx="80" cy="49" r="5"/><path d="M72 90h16" opacity=".4"/></svg></div><span class="number">PROJECT 03</span><span class="status">In development</span><h3>Autonomous drone</h3><p>Developing a drone concept with automatic charging and self-deployed surveillance capability, connecting hardware design with autonomous operation.</p><div class="tags"><span class="tag">Autonomous systems</span><span class="tag">Hardware design</span></div><!-- Specify the demonstrated capabilities, your role and the remaining development milestones. --></article>
-</div></section>
-<section id="experience"><div class="section-head"><div><p class="eyebrow">Professional practice</p><h2>Design meets simulation</h2></div></div><div class="two"><div><p class="role">Design Engineer · Electric Vehicles</p><p class="copy">I work as a design engineer on EVs, alongside postgraduate study in hybrid and electric vehicle technology. My technical toolkit includes 3D design and drafting, PCB design, computational modelling and simulation.</p><p class="copy">I am interested in connecting physical hardware with models that help explain and improve system behaviour.</p><!-- Add employer, dates, responsibilities and verified outcomes here. --></div><div class="card skills"><div><h3>Modelling & simulation</h3><p>MATLAB, Simulink, Python, PyBaMM, DFN modelling</p></div><div><h3>Mechanical design</h3><p>Creo, CATIA, 3D design & drafting</p></div><div><h3>Electronics & controls</h3><p>KiCad, BMS algorithm development</p></div><div><h3>Development workflow</h3><p>VS Code, GitHub</p></div></div></div></section>
-<section id="education"><div class="two"><div><p class="eyebrow">Academic foundation</p><h2>A foundation in engineering.<br>A focus on electric mobility.</h2></div><ol class="education"><li><h3>Executive M.Tech in Hybrid & Electric Vehicle Technology</h3><p>Indian Institute of Technology Indore</p><div class="note">Currently pursuing</div><!-- Add start year, expected graduation and confirmed dissertation topic. --></li><li><h3>B.Tech in Electrical & Electronics Engineering</h3><p>LNCT Indore · RGPV Bhopal</p><!-- Add graduation year. --></li></ol></div></section>
-<!-- Before publishing, add verified email, LinkedIn URL and a downloadable resume here. Never use placeholder contact links. -->
-</main><footer class="wrap"><span>Sumit Singh Sisodia</span><span>Design engineering &amp; electric mobility</span></footer>
+
+<dl class="facts">
+  <div><dt>battery pack configurations for 3 t and 3.5 t electric trucks</dt><dd>32 &amp; 40 kWh</dd></div>
+  <div><dt>supplier validation tests supervised, for AIS-038 compliance</dt><dd>60+</dd></div>
+  <div><dt>high-voltage powertrain components covered in DFMEA</dt><dd>30+</dd></div>
+  <div><dt>voltage error of my LFP cell model on a discharge it was not fitted to</dt><dd>13 mV</dd></div>
+</dl>
+
+<section id="work">
+  <h2>A digital model of a real LFP cell</h2>
+  <p class="section-intro">For my M.Tech project I am building a digital twin of a battery cell. The first stage is a Doyle–Fuller–Newman (DFN) electrochemical model, fitted to measured discharges of a 1.5 Ah cell.</p>
+  <div class="split">
+    <div class="card">
+      <p class="chart-title">Measured and modelled discharge, 1.5 Ah LFP cell</p>
+      <div class="legend"><span><i style="--k:var(--c0)"></i>C/5</span><span><i style="--k:var(--c1)"></i>C/2 (not used in fitting)</span><span><i style="--k:var(--c2)"></i>1C</span><span><i class="dot"></i>Measured</span><span><i class="ln"></i>Model</span></div>
+      <div class="chart" data-chart="voltage"></div>
+    </div>
+    <div>
+      <table>
+        <caption>Voltage error (RMSE)</caption>
+        <thead><tr><th>Discharge</th><th>Role</th><th class="num">Error</th></tr></thead>
+        <tbody><tr><th>C/5</th><td>Fitted</td><td class="num">13.5 mV</td></tr><tr><th>C/2</th><td>Held out</td><td class="num">13.0 mV</td></tr><tr><th>1C</th><td>Fitted</td><td class="num">10.5 mV</td></tr></tbody>
+      </table>
+      <p style="margin-top:20px">Seven parameters are fitted to the C/5 and 1C curves. The C/2 curve is kept aside to check that the model predicts, not just reproduces.</p>
+      <p><a href="projects/dfn-lfp-cell.html">Read the method, parameters and limits</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <article class="job">
+    <div class="when">2022 – present<br>Indore, India</div>
+    <div>
+      <h3>Junior Manager, EV Component Designer</h3>
+      <p class="muted">Volvo Eicher Commercial Vehicles (VECV), Electromobility Division</p>
+      <ul>
+        <li><b>Battery and powertrain design.</b> Design, integrate and test 40 kWh and 32 kWh battery packs, 3.5 kW battery cooling systems and power distribution units for electric trucks from 3.5 t to 55 t GVW.</li>
+        <li><b>Vehicle programme.</b> Core designer on the Eicher Pro X small electric truck platform (2022–2023), then instrument cluster and telematics for small commercial vehicles (2023–2024).</li>
+        <li><b>Validation and compliance.</b> Supervised 60+ supplier tests under design verification plans for packs, thermal loops and charging, against AIS-038.</li>
+        <li><b>Reliability.</b> Wrote DFMEAs covering 30+ high-voltage components, and resolved 20+ quality issues through CAPA and 8D reports.</li>
+        <li><b>Supplier engineering.</b> Ran 50+ technical specification reviews and authored 20+ product application agreements, covering LFP packs, thermal loops, charging systems and vehicle control units.</li>
+        <li><b>Automation.</b> Wrote Python and PowerShell tools for engineering workflows and data dashboards.</li>
+      </ul>
+    </div>
+  </article>
+  <article class="job">
+    <div class="when">Before 2022<br>Agra, India</div>
+    <div><h3>Engineering internships</h3><p class="muted" style="margin:0">Six weeks in electrical traction distribution at North Central Railways, and four weeks at a DVVNL traction substation.</p></div>
+  </article>
+</section>
+
+<section id="projects">
+  <h2>Other projects</h2>
+  <p class="section-intro">Each one lists what exists today and what is still open.</p>
+  <div class="grid2">
+    <article class="card">
+      <p class="state">In development</p>
+      <h3>Autonomous quadcopter</h3>
+      <p>A 1.2 kg X-frame drone, developed as a Simulink plant model alongside ESP32 flight hardware.</p>
+      <ul>
+        <li>Simulink model with cascaded position, velocity and attitude PID loops, plus motor, H-bridge and battery models</li>
+        <li>ESP32 firmware that reads an i-BUS radio or a Wi-Fi joystick page, mixes four motor outputs and cuts the motors after 800 ms without a signal</li>
+        <li>Simulated 500 mAh flights showed ideal motors recharging the battery in descent. Blocking regeneration and adding drag corrected it</li>
+        <li>Next: automatic charging and self-deployed surveillance</li>
+      </ul>
+      <p class="stack">Simulink · Simscape · ESP32 · C++ · CAD</p>
+    </article>
+    <article class="card">
+      <p class="state">Calibration under review</p>
+      <h3>NMC532 cell calibration</h3>
+      <p>A DFN model of a 2.2 Ah 18650 cell, starting from the Mohtat 2020 parameter set.</p>
+      <ul>
+        <li>Fitting both starting lithium levels freely gave 37 mV error, but added about 10% more lithium than the reference cell holds</li>
+        <li>Conserving lithium raised the error to 68 mV and under-predicted capacity: 2.15 Ah against 2.38 Ah measured</li>
+        <li>So the lower error was not physical. The electrode parameters need identifying next, not the starting state</li>
+      </ul>
+      <p class="stack">PyBaMM · SciPy · Python · MATLAB</p>
+    </article>
+    <article class="card">
+      <p class="state">Working tool</p>
+      <h3>Browser-based DFN simulator</h3>
+      <p>A local web app for running cell simulations without writing code.</p>
+      <ul>
+        <li>12 cell presets across LFP, NMC, NCA and LCO, with editable parameters and OCP tables</li>
+        <li>Seven degradation cases, covering lithium loss, active material loss, porosity and kinetics</li>
+        <li>Voltage, dQ/dV and internal states, streamed to the page as each case finishes</li>
+      </ul>
+      <p class="stack">PyBaMM · Python · JavaScript</p>
+    </article>
+    <article class="card">
+      <p class="state">Early stage</p>
+      <h3>Battery health and life estimation</h3>
+      <p>State of health (SOH) and remaining useful life (RUL) estimation, building on the cell model.</p>
+      <ul>
+        <li>Planned: a reduced model (SPMe) with an extended Kalman filter to estimate internal states from voltage, current and temperature</li>
+        <li>Planned: SEI growth and lithium plating, to track ageing</li>
+        <li>No accuracy results yet</li>
+      </ul>
+      <p class="stack">SPMe · EKF · MATLAB/Simulink</p>
+    </article>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <table class="skills"><tbody>
+    <tr><th scope="row">Battery engineering</th><td>HV pack design, battery cooling, BMS architecture, power distribution, AIS-038, DFMEA, DVP, 8D</td></tr>
+    <tr><th scope="row">Cell modelling</th><td>PyBaMM, DFN and SPMe models, parameter fitting, dQ/dV analysis, Neware cell-test data</td></tr>
+    <tr><th scope="row">Simulation and control</th><td>MATLAB, Simulink, Simscape, PID control, Kalman filtering, ROS 2, Gazebo</td></tr>
+    <tr><th scope="row">Mechanical design</th><td>Creo Parametric 7.0, 3DEXPERIENCE, CATIA (basics), drafting, PLM</td></tr>
+    <tr><th scope="row">Electronics</th><td>KiCad, SPICE, ESP32, Arduino, Embedded C/C++</td></tr>
+    <tr><th scope="row">Software and data</th><td>Python (NumPy, SciPy, Pandas, Plotly, Streamlit), PowerShell, Linux, Git, Power BI</td></tr>
+  </tbody></table>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <article class="job"><div class="when">2025 – present</div><div><h3>Executive M.Tech, Hybrid &amp; Electric Vehicle Technology</h3><p class="muted" style="margin:0">Indian Institute of Technology Indore. Coursework includes energy storage in EVs, electric machines and drives, power electronics, vehicle dynamics and ADAS.</p></div></article>
+  <article class="job"><div class="when">2022 – 2025</div><div><h3>B.Tech, Electrical &amp; Electronics Engineering</h3><p class="muted" style="margin:0">Lakshmi Narain College of Technology, Indore (RGPV Bhopal). First Division.</p></div></article>
+  <article class="job"><div class="when">2019 – 2022</div><div><h3>Diploma, Electrical Engineering</h3><p class="muted" style="margin:0">Dayalbagh Educational Institute, Agra. CGPA 8.41.</p></div></article>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="section-intro" style="margin:0">I am glad to talk about battery systems, cell modelling and EV engineering.</p>
+  <dl class="contact">
+    <div><dt>Email</dt><dd><a href="mailto:sss11aug@gmail.com">sss11aug@gmail.com</a></dd></div>
+    <div><dt>Phone</dt><dd><a href="tel:+919058385001">+91 90583 85001</a></dd></div>
+    <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/sumit-singh-sisodia">sumit-singh-sisodia</a></dd></div>
+    <div><dt>GitHub</dt><dd><a href="https://github.com/sssisodia11">sssisodia11</a></dd></div>
+  </dl>
+</section>
+</div>
+</main>
+<footer><div class="wrap">Sumit Singh Sisodia, Indore, India</div></footer>
+<script src="assets/dfn-data.js"></script>
+<script src="assets/charts.js"></script>
 </body>
 </html>
-
-
-
-
-

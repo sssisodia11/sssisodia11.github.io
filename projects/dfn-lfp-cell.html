@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DFN model of a 1.5 Ah LFP cell | Sumit Singh Sisodia</title>
+<meta name="description" content="A Doyle–Fuller–Newman model of a 1.5 Ah LFP cell, fitted at C/5 and 1C and checked on a held-out C/2 discharge with 13 mV RMSE.">
+<meta name="theme-color" content="#f6f1e9">
+<link rel="canonical" href="https://sssisodia11.github.io/projects/dfn-lfp-cell.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="../index.html" aria-label="Sumit Singh Sisodia, home">SSS.</a><div class="navlinks"><a href="#result">Result</a><a href="#inside">Inside the cell</a><a href="#model">Model</a><a href="#fit">Fitting</a><a href="#limits">Limits</a><a href="../index.html">Portfolio</a></div></nav></header>
+<main id="main" class="wrap">
+<div style="padding:56px 0 48px">
+  <h1>DFN model of a 1.5 Ah LFP cell</h1>
+  <p class="lead">This model predicts the voltage of a discharge it never saw to within 13 mV RMSE. It also estimates what is happening inside the cell, which cannot be measured in normal use.</p>
+  <p class="muted" style="max-width:640px">It is the first stage of my M.Tech project at IIT Indore: a digital twin of a battery cell.</p>
+</div>
+
+<section id="result">
+  <h2>Model against measurement</h2>
+  <p class="section-intro">Points are measured, lines are modelled. Move across the chart to compare values.</p>
+  <div class="split">
+    <div class="card">
+      <p class="chart-title">Cell voltage during discharge</p>
+      <div class="legend"><span><i style="--k:var(--c0)"></i>C/5</span><span><i style="--k:var(--c1)"></i>C/2 (held out)</span><span><i style="--k:var(--c2)"></i>1C</span><span><i class="dot"></i>Measured</span><span><i class="ln"></i>Model</span></div>
+      <div class="chart" data-chart="voltage"></div>
+    </div>
+    <div class="table-wrap"><table>
+      <caption>Accuracy at each discharge rate</caption>
+      <thead><tr><th>Rate</th><th class="num">RMSE</th><th class="num">Measured</th><th class="num">Model</th></tr></thead>
+      <tbody>
+        <tr><th>C/5</th><td class="num">13.5 mV</td><td class="num">1.545 Ah</td><td class="num">1.552 Ah</td></tr>
+        <tr><th>C/2</th><td class="num">13.0 mV</td><td class="num">1.513 Ah</td><td class="num">1.511 Ah</td></tr>
+        <tr><th>1C</th><td class="num">10.5 mV</td><td class="num">1.450 Ah</td><td class="num">1.447 Ah</td></tr>
+      </tbody></table>
+      <p style="margin-top:18px">RMSE is an average. The largest single error is about 70 mV, on the C/5 curve.</p>
+    </div>
+  </div>
+</section>
+
+<section id="inside">
+  <h2>What happens inside the cell</h2>
+  <p class="section-intro">Drag the slider to discharge the cell. At higher current, a steeper concentration gradient builds up in the electrolyte. These are model estimates, not measurements.</p>
+  <div class="scrub"><label for="discharge">Discharge progress</label><input id="discharge" type="range" min="0" max="20" value="10"><output id="discharge-out" for="discharge">50% discharged</output></div>
+  <div class="legend"><span><i style="--k:var(--c0)"></i>C/5</span><span><i style="--k:var(--c1)"></i>C/2</span><span><i style="--k:var(--c2)"></i>1C</span></div>
+  <div class="grid2">
+    <div class="card"><p class="chart-title">Lithium in the electrolyte (mol/m³)</p><div class="chart" data-chart="electrolyte"></div></div>
+    <div class="card"><p class="chart-title">Lithium at the particle surface (fraction of maximum)</p><div class="chart" data-chart="surface"></div></div>
+  </div>
+</section>
+
+<section id="model">
+  <h2>The model</h2>
+  <p class="section-intro">The DFN model treats each electrode as spherical particles in an electrolyte-filled porous layer. It solves five coupled equations: across the cell thickness (x), and along the radius of each particle (r).</p>
+  <dl class="eqs">
+    <div><dt>Lithium in the particles</dt><dd><math display="block"><mfrac><mrow><mo>∂</mo><msub><mi>c</mi><mi>s</mi></msub></mrow><mrow><mo>∂</mo><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><msup><mi>r</mi><mn>2</mn></msup></mfrac><mfrac><mo>∂</mo><mrow><mo>∂</mo><mi>r</mi></mrow></mfrac><mrow><mo>(</mo><msub><mi>D</mi><mi>s</mi></msub><msup><mi>r</mi><mn>2</mn></msup><mfrac><mrow><mo>∂</mo><msub><mi>c</mi><mi>s</mi></msub></mrow><mrow><mo>∂</mo><mi>r</mi></mrow></mfrac><mo>)</mo></mrow></math></dd></div>
+    <div><dt>Lithium in the electrolyte</dt><dd><math display="block"><mi>ε</mi><mfrac><mrow><mo>∂</mo><msub><mi>c</mi><mi>e</mi></msub></mrow><mrow><mo>∂</mo><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mo>∂</mo><mrow><mo>∂</mo><mi>x</mi></mrow></mfrac><mrow><mo>(</mo><msubsup><mi>D</mi><mi>e</mi><mtext>eff</mtext></msubsup><mfrac><mrow><mo>∂</mo><msub><mi>c</mi><mi>e</mi></msub></mrow><mrow><mo>∂</mo><mi>x</mi></mrow></mfrac><mo>)</mo></mrow><mo>+</mo><mfrac><mrow><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>t</mi><mo>+</mo></msup><mo>)</mo></mrow><mi>F</mi></mfrac><mi>a</mi><mi>j</mi></math></dd></div>
+    <div><dt>Charge in the solid</dt><dd><math display="block"><mfrac><mo>∂</mo><mrow><mo>∂</mo><mi>x</mi></mrow></mfrac><mrow><mo>(</mo><msup><mi>σ</mi><mtext>eff</mtext></msup><mfrac><mrow><mo>∂</mo><msub><mi>ϕ</mi><mi>s</mi></msub></mrow><mrow><mo>∂</mo><mi>x</mi></mrow></mfrac><mo>)</mo></mrow><mo>=</mo><mi>a</mi><mi>j</mi></math></dd></div>
+    <div><dt>Charge in the electrolyte</dt><dd><math display="block"><mfrac><mo>∂</mo><mrow><mo>∂</mo><mi>x</mi></mrow></mfrac><mrow><mo>[</mo><msup><mi>κ</mi><mtext>eff</mtext></msup><mrow><mo>(</mo><mo>−</mo><mfrac><mrow><mo>∂</mo><msub><mi>ϕ</mi><mi>e</mi></msub></mrow><mrow><mo>∂</mo><mi>x</mi></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>2</mn><mi>R</mi><mi>T</mi></mrow><mi>F</mi></mfrac><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>t</mi><mo>+</mo></msup><mo>)</mo><mfrac><mrow><mo>∂</mo><mi>ln</mi><msub><mi>c</mi><mi>e</mi></msub></mrow><mrow><mo>∂</mo><mi>x</mi></mrow></mfrac><mo>)</mo></mrow><mo>]</mo></mrow><mo>=</mo><mi>a</mi><mi>j</mi></math></dd></div>
+    <div><dt>Reaction at the surface (Butler–Volmer)</dt><dd><math display="block"><mi>j</mi><mo>=</mo><mn>2</mn><msub><mi>j</mi><mn>0</mn></msub><mi>sinh</mi><mrow><mo>(</mo><mfrac><mrow><mi>F</mi><mi>η</mi></mrow><mrow><mn>2</mn><mi>R</mi><mi>T</mi></mrow></mfrac><mo>)</mo></mrow><mo>,</mo><mspace width="1em"/><mi>η</mi><mo>=</mo><msub><mi>ϕ</mi><mi>s</mi></msub><mo>−</mo><msub><mi>ϕ</mi><mi>e</mi></msub><mo>−</mo><mi>U</mi><mo>(</mo><msub><mi>c</mi><mrow><mi>s</mi><mo>,</mo><mtext>surf</mtext></mrow></msub><mo>)</mo></math></dd></div>
+  </dl>
+  <p class="muted" style="margin-top:22px;max-width:720px">Here j is the reaction current density at the particle surface and a is the surface area per unit volume. The equations are solved in PyBaMM with the IDAKLU solver, using 20 mesh points in each electrode, the separator and each particle.</p>
+</section>
+
+<section id="fit">
+  <h2>Fitting it to the cell</h2>
+  <div class="split">
+    <div>
+      <ol style="padding-left:20px;margin-top:0">
+        <li><b>Start from published values.</b> The Prada 2013 LFP parameter set describes a different, 2.3 Ah cell.</li>
+        <li><b>Replace the graphite voltage curve.</b> The Ecker 2015 curve matched the measured end-of-discharge knee far better than the original.</li>
+        <li><b>Fit seven parameters.</b> Bounded least squares on the C/5 and 1C curves, with a soft loss so a few poor points do not dominate. Lost capacity is penalised too.</li>
+        <li><b>Check on unseen data.</b> The C/2 curve is used only after fitting.</li>
+      </ol>
+    </div>
+    <div class="table-wrap"><table>
+      <caption>Fitted values</caption>
+      <thead><tr><th>Parameter</th><th class="num">Value</th></tr></thead>
+      <tbody>
+        <tr><td>Electrode width</td><td class="num">0.183 m</td></tr>
+        <tr><td>Initial lithium fraction, graphite</td><td class="num">0.902</td></tr>
+        <tr><td>Initial lithium fraction, LFP</td><td class="num">0.0082</td></tr>
+        <tr><td>Solid diffusivity, graphite</td><td class="num">5.7 × 10⁻¹⁵ m²/s</td></tr>
+        <tr><td>Solid diffusivity, LFP</td><td class="num">8.5 × 10⁻¹⁸ m²/s</td></tr>
+        <tr><td>Reaction rate scaling, graphite</td><td class="num">0.70 ×</td></tr>
+        <tr><td>Reaction rate scaling, LFP</td><td class="num">0.30 ×</td></tr>
+      </tbody></table></div>
+  </div>
+</section>
+
+<section id="limits">
+  <h2>What this does not show yet</h2>
+  <ul style="max-width:720px;padding-left:20px">
+    <li>Validation covers constant-current discharge from C/5 to 1C. Charging, pulses and drive cycles are untested.</li>
+    <li>Temperature is held constant, so the model says nothing about heating.</li>
+    <li>Electrode thickness, porosity and particle size come from the literature, not from opening this cell.</li>
+    <li>Voltage data alone cannot separate diffusivity from particle size. The fitted diffusivities depend on the assumed radii.</li>
+    <li>Internal concentrations have not been checked against a direct measurement.</li>
+  </ul>
+  <h3 style="margin-top:34px">Next steps</h3>
+  <p style="max-width:720px">Validate on pulse tests, then reduce the DFN to a faster SPMe model and pair it with an extended Kalman filter for state estimation. Thermal and ageing effects follow.</p>
+  <div class="note"><p><b>Sources.</b> Measured discharges are of a 1.5 Ah 18500 LFP cell, from data shared by my project supervisor. Parameter sets: Prada et al. (2013) and Ecker et al. (2015), as distributed with <a href="https://pybamm.org">PyBaMM</a>.</p></div>
+</section>
+</main>
+<footer><div class="wrap"><a href="../index.html">Sumit Singh Sisodia</a></div></footer>
+<script src="../assets/dfn-data.js"></script>
+<script src="../assets/charts.js"></script>
+</body>
+</html>
