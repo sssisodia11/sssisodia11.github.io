@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orange IFR18500 | Cell Notebook | Sumit Singh Sisodia</title>
+<meta name="description" content="A 1.5 Ah LFP cell, and the subject of my DFN model.">
+<meta name="theme-color" content="#f6f1e9">
+<link rel="canonical" href="https://sssisodia11.github.io/cells/ifr18500.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="../index.html" aria-label="Sumit Singh Sisodia, home">SSS.</a><div class="navlinks"><a href="../projects/dfn-lfp-cell.html">Battery model</a><a href="../index.html#projects">Projects</a><a href="../index.html">Portfolio</a></div></nav></header>
+<nav class="tabs" aria-label="Cell Notebook"><div class="wrap"><a href="index.html">Overview</a><a href="fundamentals.html">Fundamentals</a><a href="metrics.html">Calculators</a><a href="library.html" aria-current="page">Cell library</a><a href="research.html">Test data</a></div></nav>
+<main id="main" class="wrap">
+<div class="intro"><h1>Orange IFR18500</h1><p class="lead">A 1.5 Ah LFP cell, and the subject of my DFN model.</p></div>
+<p style="margin-top:-24px;margin-bottom:36px"><a href="library.html">All cells</a></p>
+<section><div class="grid2" style="gap:48px"><div class="table-wrap"><table><caption>Published</caption><tbody><tr><th scope="row">Chemistry</th><td class="num">LFP</td></tr><tr><th scope="row">Format</th><td class="num">Cylindrical</td></tr><tr><th scope="row">Nominal voltage</th><td class="num">3.2 V</td></tr><tr><th scope="row">Capacity</th><td class="num">1.5 Ah</td></tr><tr><th scope="row">Mass</th><td class="num">45 g</td></tr><tr><th scope="row">Max. charge current</th><td class="num">1.5 A</td></tr><tr><th scope="row">Max. discharge current</th><td class="num">4.5 A</td></tr><tr><th scope="row">Voltage limits</th><td class="num">2.0–3.65 V</td></tr><tr><th scope="row">Minimum capacity</th><td class="num">1.48 Ah</td></tr><tr><th scope="row">Discharge temperature</th><td class="num">−10 to 60 °C</td></tr><tr><th scope="row">Charge temperature</th><td class="num">0 to 45 °C</td></tr></tbody></table></div><div><table><caption>Calculated</caption><tbody><tr><th scope="row">Energy</th><td class="num">4.8 Wh</td></tr><tr><th scope="row">Energy per kilogram</th><td class="num">107 Wh/kg</td></tr><tr><th scope="row">Discharge rate at max. current</th><td class="num">3C</td></tr></tbody></table><p class="small" style="margin-top:18px">Source: product specification published by the seller, <a href="https://robu.in">Robu.in</a>.</p></div></div></section>
+<section><h2>Measured discharges</h2><div class="table-wrap measure"><table><thead><tr><th>Rate</th><th class="num">Capacity</th><th class="num">Energy</th><th class="num">Average voltage</th></tr></thead><tbody><tr><th>C/5</th><td class="num">1.545 Ah</td><td class="num">4.99 Wh</td><td class="num">3.232 V</td></tr><tr><th>C/2</th><td class="num">1.513 Ah</td><td class="num">4.83 Wh</td><td class="num">3.196 V</td></tr><tr><th>1C</th><td class="num">1.450 Ah</td><td class="num">4.56 Wh</td><td class="num">3.145 V</td></tr></tbody></table></div>
+<p class="measure" style="margin-top:18px">These stop at 2.6 V, above the 2.0 V limit. The cell still delivered more than its rated 1.5 Ah at C/5. <a href="research.html">See the analysis</a> or <a href="../projects/dfn-lfp-cell.html">the DFN model</a>.</p>
+<div class="note measure"><p><b>Check the size.</b> The specification lists 65 mm × 18 mm, which is an 18650, not the 18500 in the model name. Measure the cell before designing a holder.</p></div></section>
+</main>
+<footer><div class="wrap">Cell Notebook by <a href="../index.html">Sumit Singh Sisodia</a></div></footer>
+</body>
+</html>

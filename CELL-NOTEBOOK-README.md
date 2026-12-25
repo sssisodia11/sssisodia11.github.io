@@ -1,19 +1,18 @@
 # Cell Notebook
 
-Open index.html and select Explore the Cell Notebook on the first project card. All pages work as static files, including the calculator and search. Keep the cells folder beside index.html when uploading to your portfolio host.
+Static pages, no build step. Keep the `cells` and `assets` folders together.
 
-## Page plan
-- cells/index.html: topic hub
-- fundamentals.html: concepts and original format diagrams
-- metrics.html: metrics and nominal calculator
-- library.html: searchable manufacturer references and comparison
-- p45b.html / p50b.html: source-linked cell records
-- research.html: future personal evidence, with header-only CSV template
+- `cells/index.html`: overview
+- `cells/fundamentals.html`: electrode potentials, chemistry, formats
+- `cells/metrics.html`: pack and cell calculators
+- `cells/library.html`: comparison table, with a page for each cell
+- `cells/research.html`: analysis of the 1.5 Ah LFP discharges
+- `cells/app.js`: charts and calculators. Published cell values used by the pack calculator are in `CELLS`
+- `cells/notebook-data.js`: chart data
+- `cells/style.css`: notebook styles, on top of `assets/site.css`
 
-## Editing
-Edit cell records and comparison in the HTML files; update values, source links and access dates together. Manufacturer records are separate from your own results. Add actual experimental evidence in research.html only when available. The library search reads data-name and data-capacity attributes on each record card.
+## Adding a cell
+Copy a cell page, add a row to the table in `library.html`, and add the cell to `CELLS` in `app.js` and to the list in `metrics.html`. Link the source. Do not copy from datasheets marked confidential.
 
-No server, package installation, API key or build step is required. No external fonts, images or scripts are loaded. External reference links require internet.
-
-## Before publishing
-Replace portfolio contact placeholders. Check the manufacturer datasheet revision for any cell used in an engineering design. The two product records intentionally omit operating-current limits because those need full test-condition context.
+## Sources
+Diffusivity values: LiionDB (MIT licence, copyright 2021 LiionDB). Electrode potentials: PyBaMM parameter sets.

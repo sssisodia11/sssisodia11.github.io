@@ -1,1 +1,35 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="An engineering notebook on battery cells: understand the fundamentals, read specifications and connect cell behaviour to modelling."><title>Small cell. Big engineering decisions. | Sumit Singh Sisodia</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="../index.html">SSS.<small>ENGINEERING PORTFOLIO</small></a><a href="../index.html#projects">← Back to portfolio</a></header><div class="layout"><aside><p class="eyebrow">THE CELL NOTEBOOK</p><nav aria-label="Cell notebook"><a href="index.html" aria-current="page">Overview</a><a href="fundamentals.html" >Cell fundamentals</a><a href="metrics.html" >Metrics & calculator</a><a href="library.html" >Cell library</a><a href="research.html" >Research notes</a></nav><p class="aside-note">Battery engineering<br>From fundamentals to evidence.</p></aside><main id="main"><p class="eyebrow">SUMIT SINGH SISODIA / BATTERY CELLS</p><h1>Small cell.<br>Big engineering decisions.</h1><p class="lead">An engineering notebook on battery cells: understand the fundamentals, read specifications and connect cell behaviour to modelling.</p><div class="hero-art"><svg class="cell-art" viewBox="0 0 180 115" role="img" aria-label="cylinder cell schematic" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="90" cy="26" rx="32" ry="10"/><path d="M58 26v62c0 14 64 14 64 0V26M58 88c0-14 64-14 64 0"/><path d="M80 16v-5h20v5"/></svg><svg class="cell-art" viewBox="0 0 180 115" role="img" aria-label="prism cell schematic" fill="none" stroke="currentColor" stroke-width="2"><rect x="45" y="28" width="85" height="68" rx="5"/><path d="m45 28 15-13h85v68l-15 13M130 28l15-13M67 15V7h15v8m31 0V7h15v8"/></svg><svg class="cell-art" viewBox="0 0 180 115" role="img" aria-label="pouch cell schematic" fill="none" stroke="currentColor" stroke-width="2"><path d="M57 25h70l7 72H50l7-72Z"/><path d="M68 25V9h12v16m25 0V9h12v16M62 34h58l5 55H58z"/></svg><span>CYLINDRICAL / PRISMATIC / POUCH</span></div><div class="section-title"><h2>Choose your starting point</h2><span>01 — 04</span></div><div class="grid"><a class="card link" href="fundamentals.html"><span class="eyebrow">01 / UNDERSTAND</span><h3>Inside the cell</h3><p>Electrodes, ion transport and the difference between chemistry and packaging.</p><b>Explore fundamentals →</b></a><a class="card link" href="metrics.html"><span class="eyebrow">02 / QUANTIFY</span><h3>Read the numbers</h3><p>Capacity, energy and C-rate, with an interactive first-order calculator.</p><b>Explore metrics →</b></a><a class="card link" href="library.html"><span class="eyebrow">03 / INVESTIGATE</span><h3>Cell reference library</h3><p>Search manufacturer-sourced records and compare nominal specifications.</p><b>Browse cells →</b></a><a class="card link" href="research.html"><span class="eyebrow">04 / DOCUMENT</span><h3>From data to model</h3><p>A structure for future digital-twin, SOH and RUL research evidence.</p><b>View research notes →</b></a></div><div class="note"><strong>What is available today?</strong><p>Two manufacturer reference records, an educational calculator and introductory notes. My <a href="../projects/dfn-lfp-cell.html">DFN model of a 1.5 Ah LFP cell</a> is compared with measured discharges.</p></div><p class="source">Further reading: <a href="https://www.energy.gov/science/doe-explainsbatteries">US Department of Energy — Batteries</a>. Topic navigation inspired by <a href="https://www.batterydesign.net/battery-cell/">Battery Design’s cell hub</a>. Text and diagrams here are original.</p><footer>Cell Notebook · Curated engineering references<br>Published references and personal research are identified separately.</footer></main></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview | Cell Notebook | Sumit Singh Sisodia</title>
+<meta name="description" content="Battery cell notes: electrode chemistry, sizing calculators, a sourced cell library and analysed LFP test data.">
+<meta name="theme-color" content="#f6f1e9">
+<link rel="canonical" href="https://sssisodia11.github.io/cells/index.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="../index.html" aria-label="Sumit Singh Sisodia, home">SSS.</a><div class="navlinks"><a href="../projects/dfn-lfp-cell.html">Battery model</a><a href="../index.html#projects">Projects</a><a href="../index.html">Portfolio</a></div></nav></header>
+<nav class="tabs" aria-label="Cell Notebook"><div class="wrap"><a href="index.html" aria-current="page">Overview</a><a href="fundamentals.html">Fundamentals</a><a href="metrics.html">Calculators</a><a href="library.html">Cell library</a><a href="research.html">Test data</a></div></nav>
+<main id="main" class="wrap">
+<div class="intro"><h1>Cell Notebook</h1><p class="lead">My working notes on lithium-ion cells: how they behave, how to size them, and what my own test analysis shows.</p></div>
+<section><h2>From the test data</h2>
+<div class="split"><div class="card"><p class="chart-title">Incremental capacity of a 1.5 Ah LFP cell (Ah/V)</p><div class="legend"><span><i style="--k:var(--c0)"></i>C/5</span><span><i style="--k:var(--c1)"></i>C/2</span><span><i style="--k:var(--c2)"></i>1C</span></div><div class="chart" id="dqdv"></div></div>
+<div><p>Each peak marks a voltage where the cell gives up a lot of charge. Discharging faster flattens the peaks and pushes them to lower voltage.</p><p>Going from C/5 to 1C cost this cell 6% of its capacity and 9% of its energy.</p><p><a href="research.html">See the full analysis</a></p></div></div></section>
+<section><h2>Contents</h2><ul class="index-list">
+<li><a href="fundamentals.html">Fundamentals</a><p>What sets a cell's voltage, why LFP is flat and NMC slopes, and how the three cell formats differ.</p></li>
+<li><a href="metrics.html">Calculators</a><p>Cell energy, current and heat. Pack sizing from a target voltage, energy and power.</p></li>
+<li><a href="library.html">Cell library</a><p>Four cells with published specifications, each linked to its source.</p></li>
+<li><a href="research.html">Test data</a><p>dQ/dV, energy and resistance from measured discharges, and fitted diffusivities compared with published ones.</p></li>
+</ul></section>
+</main>
+<footer><div class="wrap">Cell Notebook by <a href="../index.html">Sumit Singh Sisodia</a></div></footer>
+<script src="notebook-data.js"></script>
+<script src="../assets/charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -2,7 +2,6 @@
 // Small dependency-free SVG charts. Data comes from assets/dfn-data.js (window.DFN).
 (() => {
   const D = window.DFN;
-  if (!D) return;
   const NS = 'http://www.w3.org/2000/svg';
   const color = i => `var(--c${i})`;
 
@@ -29,8 +28,8 @@
     let cursor = null, draw = () => {};
 
     function build() {
-      const W = Math.max(280, host.clientWidth), H = W < 480 ? 270 : 330;
-      const m = {l: 48, r: 12, t: o.bands ? 26 : 12, b: 46};
+      const W = Math.max(280, host.clientWidth), H = o.h || (W < 480 ? 270 : 330);
+      const m = {l: o.ml || 48, r: 12, t: o.bands ? 26 : 12, b: 46};
       const X = v => m.l + (v - o.x[0]) / (o.x[1] - o.x[0]) * (W - m.l - m.r);
       const Y = v => H - m.b - (v - o.y[0]) / (o.y[1] - o.y[0]) * (H - m.t - m.b);
       host.querySelector('svg')?.remove();
@@ -45,7 +44,7 @@
         el('line', {x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), class: 'gridline'}, svg);
         el('text', {x: m.l - 8, y: Y(t) + 4, 'text-anchor': 'end'}, svg, o.yf ? o.yf(t) : t);
       });
-      o.xt.forEach(t => el('text', {x: X(t), y: H - m.b + 19, 'text-anchor': 'middle'}, svg, t));
+      o.xt.forEach(t => el('text', {x: X(t), y: H - m.b + 19, 'text-anchor': 'middle'}, svg, o.xf ? o.xf(t) : t));
       el('text', {x: (m.l + W - m.r) / 2, y: H - 5, 'text-anchor': 'middle'}, svg, o.xl);
       const marks = el('g', {}, svg), over = el('g', {}, svg);
 
@@ -100,6 +99,9 @@
     }).observe(host);
     return () => draw();
   }
+
+  window.lineChart = chart; // reused by cells/app.js
+  if (!D) return;
 
   document.querySelectorAll('[data-chart=voltage]').forEach(host => chart(host, {
     label: 'Cell voltage against discharged capacity at C/5, C/2 and 1C. Model lines closely follow the measured points. Error values are in the table on this page.',
